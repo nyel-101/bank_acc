@@ -5,6 +5,7 @@ A project repository for bank_acc.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `bank_acc.py`
 - `furry/`
 - `fury/`
